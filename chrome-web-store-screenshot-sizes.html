@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Chrome Web Store Screenshot and Promo Sizes | ShotDeck</title>
+    <meta name="description" content="Check Chrome Web Store screenshot, small promo tile, and marquee dimensions. Download an example and export PNGs at all three sizes for free in ShotDeck.">
+    <link rel="canonical" href="https://shotdeck.site/chrome-web-store-screenshot-sizes.html">
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: radial-gradient(ellipse at 20% 0%, #162345, transparent 40rem), #101317;
+        color: #f2f5fc;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      a { color: #acc7ff; text-underline-offset: .2em; }
+      a:focus-visible { outline: 2px solid #acc7ff; outline-offset: 4px; }
+      .shell { width: min(100% - 2.5rem, 67rem); margin-inline: auto; }
+      .site-header { padding-block: 1.1rem; border-bottom: 1px solid #ffffff22; }
+      .brand { color: #f2f5fc; font-weight: 750; text-decoration: none; }
+      main { padding-block: clamp(2rem, 6vw, 4.5rem); }
+      .intro { max-width: 51rem; }
+      h1, h2, h3, p { margin: 0; }
+      h1 {
+        max-width: 22ch;
+        font-size: clamp(2.25rem, 5.5vw, 4rem);
+        line-height: 1.06;
+        letter-spacing: -.04em;
+        text-wrap: balance;
+      }
+      h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); line-height: 1.25; }
+      h3 { font-size: 1.05rem; line-height: 1.35; }
+      .lead { max-width: 54ch; margin-top: 1rem; color: #cbd4e4; font-size: 1.08rem; }
+      .byline { margin-top: .85rem; color: #aebbd0; font-size: .9rem; }
+      .button {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        margin-top: 1.4rem;
+        padding: .55rem 1rem;
+        border-radius: .55rem;
+        background: #a9c6ff;
+        color: #102044;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      section { margin-top: clamp(2.25rem, 5vw, 3.5rem); }
+      .sizes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem; margin-top: 1rem; }
+      .size-card {
+        display: grid;
+        align-content: start;
+        gap: .45rem;
+        padding: clamp(1rem, 2.5vw, 1.35rem);
+        border: 1px solid #323c51;
+        border-radius: .8rem;
+        background: #191f2b;
+      }
+      .dimensions { color: #b9d0ff; font-size: 1.6rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+      .size-card p:not(.dimensions), .reference, figcaption { color: #c1ccdd; }
+      .reference { margin-top: .9rem; font-size: .9rem; }
+      .export-guide { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.3rem, 4vw, 2.75rem); }
+      ol { margin-block: 1rem; padding-inline-start: 1.55rem; }
+      li + li { margin-top: .6rem; }
+      .free-note { padding: .75rem .9rem; border-inline-start: 3px solid #96b9ff; background: #1a2438; }
+      figure { margin: 0; }
+      img { display: block; width: 100%; height: auto; border: 1px solid #3b4760; border-radius: .7rem; }
+      figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; margin-top: .65rem; font-size: .9rem; }
+      figcaption a { display: inline-block; padding-block: .35rem; font-weight: 650; }
+      @media (max-width: 740px) {
+        .sizes, .export-guide { grid-template-columns: minmax(0, 1fr); }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell"><a class="brand" href="./landing.html">ShotDeck</a></div>
+    </header>
+    <main class="shell">
+      <div class="intro">
+        <h1>Chrome Web Store screenshot and promo sizes</h1>
+        <p class="lead">Pick the right size for your listing screenshots, small promo tile, and marquee.</p>
+        <p class="byline">Written by the makers of ShotDeck · <a href="./">shotdeck.site</a></p>
+        <a class="button" href="./">Export with ShotDeck</a>
+      </div>
+
+      <section aria-labelledby="sizes-heading">
+        <h2 id="sizes-heading">Choose an image size</h2>
+        <div class="sizes">
+          <article class="size-card">
+            <h3>Listing screenshot</h3>
+            <p class="dimensions">1280 × 800 px</p>
+            <p>Show how your extension works on its listing page. Chrome requires at least one screenshot and accepts up to five. It also accepts 640 × 400 px.</p>
+          </article>
+          <article class="size-card">
+            <h3>Small promo tile</h3>
+            <p class="dimensions">440 × 280 px</p>
+            <p>An optional promotional image for your extension. Google recommends supplying one for better placement.</p>
+          </article>
+          <article class="size-card">
+            <h3>Marquee</h3>
+            <p class="dimensions">1400 × 560 px</p>
+            <p>An optional wide image used if Chrome selects your extension for a marquee placement.</p>
+          </article>
+        </div>
+        <p class="reference">See Google’s <a href="https://developer.chrome.com/docs/webstore/cws-dashboard-listing">listing requirements</a> and <a href="https://developer.chrome.com/docs/webstore/images">image guidance</a>.</p>
+      </section>
+
+      <section class="export-guide" aria-labelledby="export-heading">
+        <div>
+          <h2 id="export-heading">Export a PNG in ShotDeck</h2>
+          <ol>
+            <li>Open Studio and import your image, or try the built-in Fieldnote example.</li>
+            <li>In <strong>Platform size</strong>, choose the Chrome Web Store <strong>Screenshot</strong>, <strong>Small Promo</strong>, or <strong>Marquee</strong> preset.</li>
+            <li>Choose <strong>Export → Export PNG</strong> to download the current slide at the selected size.</li>
+          </ol>
+          <p class="free-note">All three presets support free single-PNG exports. The screenshot preset exports at 1280 × 800 px.</p>
+        </div>
+        <figure>
+          <img src="./examples/fieldnote-chrome-store-1280x800.png" width="1280" height="800" alt="A ShotDeck export of the Fieldnote sample showing its capture inbox">
+          <figcaption><a href="./examples/fieldnote-chrome-store-1280x800.png" download>Download example PNG</a><span>1280 × 800 px</span></figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>
